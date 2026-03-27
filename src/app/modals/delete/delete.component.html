@@ -1,0 +1,11 @@
+<div class="overlay">
+  <div class="modal">
+    <h2 class="modal-title">Вы действительно хотите удалить статью {{ article.title }}?</h2>
+    <div class="modal-footer">
+      <button class="button close-btn" (click)="closeModal()">Отмена</button>
+      <button class="button delete-btn" (click)="deleteArticle()">
+        Удалить
+      </button>
+    </div>
+  </div>
+</div>

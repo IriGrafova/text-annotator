@@ -4,7 +4,7 @@
     <h2 class="modal-header">
       {{ mode === "edit" ? "Редактировать статью" : "Добавить статью" }}
     </h2>
-    <form [formGroup]="form" (ngSubmit)="saveArticle()">
+    <form [formGroup]="form" (ngSubmit)="saveArticle()" (click)="$event.stopPropagation()">
       <div class="modal-body">
         <div class="form-group">
           <label for="title">Название статьи</label>
